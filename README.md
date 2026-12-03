@@ -3,10 +3,6 @@
 **Subject:** Python Programming Lab  
 **Programme:** B.Tech  
 
-## Contents
-
-This repository contains 50 Python programs based on string operations, string methods, lists and list operations.
-
 ## Programs List
 
 | Question No. | File Name | Description |
@@ -62,17 +58,3 @@ This repository contains 50 Python programs based on string operations, string m
 | 49 | [Q49.py](Q49.py) | Demonstrate tuple immutability and create a modified tuple using concatenation. |
 | 50 | [Q50.py](Q50.py) | Create two sets and perform union, intersection, difference and symmetric difference. |
 
-## How to Run
-
-1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the folder in VS Code or any Python IDE.
-4. Run any program using:
-
-```bash
-python Q01.py
-```
-
-## Repository Files
-
-This repository contains 50 individual Python programs (`Q01.py` to `Q50.py`) and this README file.
